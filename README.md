@@ -32,4 +32,5 @@ The dashboard transforms raw quality data into meaningful visual insights, helpi
 This dashboard aims to transform traditional quality monitoring into a more automated, visual, and insight-driven process. It provides the QA team with a structured approach to understanding quality performance, identifying improvement opportunities, and strengthening overall product quality.
 
 **Developed for:** Quality Assurance (QA) Department – Home Appliance Manufacturing Industry.
+
 https://github.com/Partho-102/HTML-QA-DASHBOARD/blob/main/Screenshot_8.png
